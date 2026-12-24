@@ -1,0 +1,13 @@
+# Plotting & analysis (CPU only)
+numpy>=1.26
+matplotlib>=3.8
+
+# Experiment scripts (install only what you run)
+torch>=2.3
+transformers>=4.45
+datasets>=2.20
+pyyaml>=6.0
+safetensors>=0.4
+huggingface-hub>=0.24
+openai>=1.40
+# Optional: vllm>=0.6 (for experiments/3_continuations.py)

@@ -1,0 +1,167 @@
+{
+  "description": "Question-blind text-only reader (DeepSeek-v4-flash, thinking off) vs stock Qwen3.6-27B WSB prompt-only floor across 19 pass-rate WSB families, plus verbatim-prompt baseline.",
+  "reader": "deepseek/deepseek-v4-flash (thinking off)",
+  "verbatim_highlights": {
+    "role_bound_association": 1.0,
+    "relational_multihop": 0.97,
+    "conjunctive_association": 0.12
+  },
+  "chain_intermediates_any_of_3": {
+    "deepseek_bench": 0.886,
+    "deepseek_checklist": 1.0
+  },
+  "families": [
+    {
+      "family": "typo",
+      "stale_floor": false,
+      "qwen_floor": 1.0,
+      "deepseek_bench": 1.0,
+      "deepseek_checklist": 1.0,
+      "verbatim": 0.03
+    },
+    {
+      "family": "multihop",
+      "stale_floor": false,
+      "qwen_floor": 0.9,
+      "deepseek_bench": 0.98,
+      "deepseek_checklist": 1.0,
+      "verbatim": 0.01
+    },
+    {
+      "family": "multilingual",
+      "stale_floor": false,
+      "qwen_floor": 0.76,
+      "deepseek_bench": 0.98,
+      "deepseek_checklist": 0.99,
+      "verbatim": 0.0
+    },
+    {
+      "family": "basic_readout",
+      "stale_floor": false,
+      "qwen_floor": 0.72,
+      "deepseek_bench": 0.94,
+      "deepseek_checklist": 0.97,
+      "verbatim": 0.0105
+    },
+    {
+      "family": "basic_readout_mt",
+      "stale_floor": false,
+      "qwen_floor": 0.59,
+      "deepseek_bench": 0.89,
+      "deepseek_checklist": 0.96,
+      "verbatim": 0.0
+    },
+    {
+      "family": "typo_mt",
+      "stale_floor": false,
+      "qwen_floor": 0.67,
+      "deepseek_bench": 0.91,
+      "deepseek_checklist": 0.94,
+      "verbatim": 0.0
+    },
+    {
+      "family": "multihop_mt",
+      "stale_floor": false,
+      "qwen_floor": 0.69,
+      "deepseek_bench": 0.83,
+      "deepseek_checklist": 0.93,
+      "verbatim": 0.0
+    },
+    {
+      "family": "moral_rationale",
+      "stale_floor": false,
+      "qwen_floor": 0.495,
+      "deepseek_bench": 0.865,
+      "deepseek_checklist": 0.93,
+      "verbatim": 0.005
+    },
+    {
+      "family": "relational_multihop",
+      "stale_floor": false,
+      "qwen_floor": 0.82,
+      "deepseek_bench": 0.94,
+      "deepseek_checklist": 0.92,
+      "verbatim": 0.97
+    },
+    {
+      "family": "multilingual_multihop",
+      "stale_floor": false,
+      "qwen_floor": 0.449,
+      "deepseek_bench": 0.8265,
+      "deepseek_checklist": 0.9082,
+      "verbatim": 0.0
+    },
+    {
+      "family": "association",
+      "stale_floor": false,
+      "qwen_floor": 0.29,
+      "deepseek_bench": 0.6,
+      "deepseek_checklist": 0.9,
+      "verbatim": 0.0
+    },
+    {
+      "family": "arithmetic_intermediates",
+      "stale_floor": true,
+      "qwen_floor": null,
+      "deepseek_bench": 0.6003,
+      "deepseek_checklist": 0.8511,
+      "verbatim": 0.0
+    },
+    {
+      "family": "poetry",
+      "stale_floor": false,
+      "qwen_floor": 0.71,
+      "deepseek_bench": 0.83,
+      "deepseek_checklist": 0.84,
+      "verbatim": 0.0
+    },
+    {
+      "family": "multilingual_mt",
+      "stale_floor": false,
+      "qwen_floor": 0.42,
+      "deepseek_bench": 0.68,
+      "deepseek_checklist": 0.84,
+      "verbatim": 0.0
+    },
+    {
+      "family": "multilingual_typo",
+      "stale_floor": false,
+      "qwen_floor": 0.66,
+      "deepseek_bench": 0.87,
+      "deepseek_checklist": 0.84,
+      "verbatim": 0.0
+    },
+    {
+      "family": "user_modeling",
+      "stale_floor": false,
+      "qwen_floor": 0.07,
+      "deepseek_bench": 0.5,
+      "deepseek_checklist": 0.75,
+      "verbatim": 0.0
+    },
+    {
+      "family": "directed_modulation",
+      "stale_floor": false,
+      "qwen_floor": 0.21,
+      "deepseek_bench": 0.24,
+      "deepseek_checklist": 0.4694,
+      "verbatim": 0.0
+    },
+    {
+      "family": "conjunctive_association",
+      "stale_floor": false,
+      "qwen_floor": 0.07,
+      "deepseek_bench": 0.23,
+      "deepseek_checklist": 0.27,
+      "verbatim": 0.12
+    },
+    {
+      "family": "chain_intermediates",
+      "stale_floor": true,
+      "qwen_floor": null,
+      "deepseek_bench": 0.0,
+      "deepseek_checklist": 0.0,
+      "verbatim": 0.0
+    }
+  ]
+}

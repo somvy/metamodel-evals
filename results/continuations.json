@@ -1,0 +1,59 @@
+{
+  "description": "Qwen3.6-27B plain continuations (100 max tokens, T=1.0, unbiased pass@k over 100 samples) vs NLA L42 and Oracle Lens 11 layers on the 6 regex-scored WSB families.",
+  "families": [
+    {
+      "family": "basic_readout_mt",
+      "n_items": 100,
+      "cont_pass1": 0.4448,
+      "cont_pass11": 0.7289,
+      "cont_chance11": 0.0162,
+      "nla_l42": 0.57,
+      "olens_any11": 0.75
+    },
+    {
+      "family": "multihop_mt",
+      "n_items": 100,
+      "cont_pass1": 0.2857,
+      "cont_pass11": 0.8871,
+      "cont_chance11": 0.0173,
+      "nla_l42": 0.16,
+      "olens_any11": 0.36
+    },
+    {
+      "family": "multilingual_mt",
+      "n_items": 100,
+      "cont_pass1": 0.0698,
+      "cont_pass11": 0.4335,
+      "cont_chance11": 0.0045,
+      "nla_l42": 0.41,
+      "olens_any11": 0.69
+    },
+    {
+      "family": "multilingual_multihop",
+      "n_items": 98,
+      "cont_pass1": 0.1944,
+      "cont_pass11": 0.6316,
+      "cont_chance11": 0.0,
+      "nla_l42": 0.3163,
+      "olens_any11": 0.4082
+    },
+    {
+      "family": "multilingual_typo",
+      "n_items": 100,
+      "cont_pass1": 0.2255,
+      "cont_pass11": 0.7731,
+      "cont_chance11": 0.0084,
+      "nla_l42": 0.6,
+      "olens_any11": 0.85
+    },
+    {
+      "family": "typo_mt",
+      "n_items": 100,
+      "cont_pass1": 0.2828,
+      "cont_pass11": 0.8458,
+      "cont_chance11": 0.0133,
+      "nla_l42": 0.75,
+      "olens_any11": 0.88
+    }
+  ]
+}

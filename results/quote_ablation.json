@@ -1,0 +1,190 @@
+{
+  "description": "Quote-deletion FVE ablation and PastLens backwards exact-match decay across 5 released NLA models on fresh on-policy UltraChat generations.",
+  "models": [
+    {
+      "tag": "qwen7b",
+      "label": "Qwen2.5-7B L20",
+      "nla": "kitft/nla-qwen2.5-7b-L20",
+      "fve": {
+        "full": 0.7657,
+        "rand_del_prose": 0.5752,
+        "drop_past": 0.2554,
+        "quote_strip": -0.2742
+      },
+      "pastlens_decay": {
+        "1": {
+          "n": 3311,
+          "exact": 1.0
+        },
+        "2": {
+          "n": 2193,
+          "exact": 0.5477
+        },
+        "3": {
+          "n": 1907,
+          "exact": 0.3571
+        },
+        "4": {
+          "n": 1583,
+          "exact": 0.1883
+        },
+        "5": {
+          "n": 1323,
+          "exact": 0.1126
+        },
+        "6": {
+          "n": 1160,
+          "exact": 0.0612
+        }
+      }
+    },
+    {
+      "tag": "gemma12",
+      "label": "Gemma3-12B L32",
+      "nla": "kitft/nla-gemma-3-12b-L32",
+      "fve": {
+        "full": 0.7275,
+        "rand_del_prose": 0.6528,
+        "drop_past": 0.475,
+        "quote_strip": 0.0782
+      },
+      "pastlens_decay": {
+        "1": {
+          "n": 2501,
+          "exact": 1.0
+        },
+        "2": {
+          "n": 1590,
+          "exact": 0.5038
+        },
+        "3": {
+          "n": 1354,
+          "exact": 0.2393
+        },
+        "4": {
+          "n": 1135,
+          "exact": 0.1366
+        },
+        "5": {
+          "n": 945,
+          "exact": 0.0794
+        },
+        "6": {
+          "n": 734,
+          "exact": 0.0177
+        }
+      }
+    },
+    {
+      "tag": "gemma27",
+      "label": "Gemma3-27B L41",
+      "nla": "kitft/nla-gemma-3-27b-L41",
+      "fve": {
+        "full": 0.758,
+        "rand_del_prose": 0.6759,
+        "drop_past": 0.4309,
+        "quote_strip": -0.1841
+      },
+      "pastlens_decay": {
+        "1": {
+          "n": 2803,
+          "exact": 1.0
+        },
+        "2": {
+          "n": 2256,
+          "exact": 0.6042
+        },
+        "3": {
+          "n": 1736,
+          "exact": 0.3618
+        },
+        "4": {
+          "n": 1378,
+          "exact": 0.193
+        },
+        "5": {
+          "n": 1092,
+          "exact": 0.1255
+        },
+        "6": {
+          "n": 834,
+          "exact": 0.1151
+        }
+      }
+    },
+    {
+      "tag": "qwen36",
+      "label": "Qwen3.6-27B L42",
+      "nla": "ceselder/qwen3.6-27b-nla-rl",
+      "fve": {
+        "full": 0.6661,
+        "rand_del_prose": 0.6205,
+        "drop_past": 0.4387,
+        "quote_strip": 0.2518
+      },
+      "pastlens_decay": {
+        "1": {
+          "n": 2084,
+          "exact": 1.0
+        },
+        "2": {
+          "n": 1512,
+          "exact": 0.707
+        },
+        "3": {
+          "n": 1305,
+          "exact": 0.4966
+        },
+        "4": {
+          "n": 1207,
+          "exact": 0.3513
+        },
+        "5": {
+          "n": 1135,
+          "exact": 0.2388
+        },
+        "6": {
+          "n": 1056,
+          "exact": 0.1771
+        }
+      }
+    },
+    {
+      "tag": "llama70b",
+      "label": "Llama3.3-70B L53",
+      "nla": "kitft/nla-llama-3.3-70b-L53",
+      "fve": {
+        "full": 0.7864,
+        "rand_del_prose": 0.6908,
+        "drop_past": 0.3581,
+        "quote_strip": -0.1108
+      },
+      "pastlens_decay": {
+        "1": {
+          "n": 3193,
+          "exact": 1.0
+        },
+        "2": {
+          "n": 2880,
+          "exact": 0.8115
+        },
+        "3": {
+          "n": 2583,
+          "exact": 0.5819
+        },
+        "4": {
+          "n": 2273,
+          "exact": 0.4272
+        },
+        "5": {
+          "n": 1933,
+          "exact": 0.2856
+        },
+        "6": {
+          "n": 1643,
+          "exact": 0.2142
+        }
+      }
+    }
+  ]
+}
